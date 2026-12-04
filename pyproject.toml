@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elnemer-devtools"
+version = "1.0.0"
+description = "All-in-one zero-dependency CLI & Python SDK uniting 32 everyday developer utilities (Codegen, JWT/Env/SQL/Docker/K8s Auditing, LLM FinOps, Resilience)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Eng. Mahmoud Bek ElNemer", email = "tt21913@gmail.com"}]
+keywords = ["devtools", "cli", "codegen", "security", "sql", "docker", "kubernetes", "llm"]
+
+[project.scripts]
+elnemer-dev = "elnemer_devtools.cli:main"
