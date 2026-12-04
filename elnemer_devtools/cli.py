@@ -12,6 +12,9 @@ def main(argv=None):
         for cmd in sorted(COMMANDS.keys()):
             print(f"  - {cmd}")
         return 0
+    if args[0] in ("-V", "--version", "version"):
+        print(f"elnemer-dev {__version__}")
+        return 0
     if args[0] == "list":
         for cmd in sorted(COMMANDS.keys()):
             print(cmd)
