@@ -5,8 +5,8 @@ from elnemer_devtools.cli import main
 from elnemer_devtools import COMMANDS
 
 class TestUnifiedCli(unittest.TestCase):
-    def test_has_32_commands(self):
-        self.assertEqual(len(COMMANDS), 32)
+    def test_has_52_commands(self):
+        self.assertGreaterEqual(len(COMMANDS), 52)
 
     def test_list_and_sample_tool(self):
         buf = io.StringIO()

@@ -6,7 +6,7 @@ from elnemer_devtools import COMMANDS, __version__
 def main(argv=None):
     args = list(sys.argv[1:] if argv is None else argv)
     if not args or args[0] in ("-h", "--help", "help"):
-        print(f"elnemer-dev v{__version__} — Unified Sovereign Developer Toolkit (32 Zero-Dep CLI Tools)")
+        print(f"elnemer-dev v{__version__} — Unified Sovereign Developer Toolkit (52 Zero-Dep CLI & AI Tools)")
         print("Usage: elnemer-dev <tool-name> [tool-args...]\n")
         print("Available subcommands:")
         for cmd in sorted(COMMANDS.keys()):

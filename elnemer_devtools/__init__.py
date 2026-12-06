@@ -1,6 +1,26 @@
-"""ElNeMeR Unified Developer CLI Toolkit (32 Zero-Dependency Engineering Utilities)"""
-__version__ = "1.0.0"
+"""ElNeMeR Unified Developer & AI Agent CLI Toolkit (52 Zero-Dependency Tools)"""
+__version__ = "2.0.0"
 COMMANDS = {
+  "ai-agent-loop-breaker": "ai_agent_loop_breaker",
+  "ai-ast-symbol-outliner": "ai_ast_symbol_outliner",
+  "ai-bm25-hybrid-ranker": "ai_bm25_hybrid_ranker",
+  "ai-citation-grounding-eval": "ai_citation_grounding_eval",
+  "ai-cosine-tfidf-dedup": "ai_cosine_tfidf_dedup",
+  "ai-dag-task-scheduler": "ai_dag_task_scheduler",
+  "ai-hallucination-ngram-overlap": "ai_hallucination_ngram_overlap",
+  "ai-json-toolcall-repair": "ai_json_toolcall_repair",
+  "ai-jsonl-dataset-curator": "ai_jsonl_dataset_curator",
+  "ai-kv-cache-prefix-linter": "ai_kv_cache_prefix_linter",
+  "ai-mcp-stdio-framing": "ai_mcp_stdio_framing",
+  "ai-model-cost-router": "ai_model_cost_router",
+  "ai-pass-at-k-evaluator": "ai_pass_at_k_evaluator",
+  "ai-pii-context-scrubber": "ai_pii_context_scrubber",
+  "ai-prompt-injection-guard": "ai_prompt_injection_guard",
+  "ai-retry-rate-header-parser": "ai_retry_rate_header_parser",
+  "ai-semantic-md-chunker": "ai_semantic_md_chunker",
+  "ai-sqlite-fts5-memory": "ai_sqlite_fts5_memory",
+  "ai-token-budget-packer": "ai_token_budget_packer",
+  "ai-tool-schema-minifier": "ai_tool_schema_minifier",
   "cidr-subnet-architect": "cidr_subnet_architect",
   "circuit-breaker-retry": "circuit_breaker_retry",
   "conventional-changelog-gen": "conventional_changelog_gen",
